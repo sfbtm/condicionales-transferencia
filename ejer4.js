@@ -33,3 +33,6 @@ switch (numero) {
         console.log("Numero no valido. Reintente")
 }
 
+console.log("----------------------------")
+
+console.log("Si el usuario elije un numero que no está entre 1 y 4, el default se activará y le dirá al usuario que el numero no es valido")
