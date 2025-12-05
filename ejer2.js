@@ -9,8 +9,8 @@
 const prompt = require('prompt-sync')();
 
 //solicitar edad
-const EDAD = prompt("Ingrese su edad: ");
-let edadNum = parseInt(EDAD);
+const edad = prompt("Ingrese su edad: ");
+let edadNum = parseInt(edad);
 
 // valor de precio
 let precio = 0

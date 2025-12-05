@@ -3,10 +3,10 @@
 // Su assitencia es mayor o igual a 80%
 // Si no cumple ambas condiciones, debe mostrar reprobado
 
-const NOTA = 60;
-const ASISTENCIA = 0.8;
+const nota = 60;
+const asistencia = 0.8;
 
-if (NOTA >= 60 && ASISTENCIA >= 0.8){
+if (nota >= 60 && asistencia >= 0.8){
     console.log("Estudiante aprobado")
 } else {
     console.log("Estudiante reprobado")
